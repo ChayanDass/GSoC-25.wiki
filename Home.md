@@ -37,15 +37,15 @@ The project focuses on enhancing LicenseDB with robust features like database mi
 ### ✅ Database Migrations  
 **PR:** [fossology/LicenseDB – #134](https://github.com/fossology/LicenseDb/pull/134)
 
-#### 📍 Background  
+####  Background  
 In the context of the LicenseDB project, database migrations are essential to evolve the database schema reliably as new features get introduced. Before this work, LicenseDB lacked a standard migration system, making schema changes risky and non-versioned.
 
-#### 🎯 Objective  
+####  Objective  
 - Introduce database migration support using `golang-migrate/migrate`.
 - Enable version-controlled, reversible, and safe schema upgrades.
 - Ensure compatibility with existing and future database changes.
 
-#### 🛠️ Technical Approach  
+####  Technical Approach  
 - Added a dedicated `migrations/` folder with versioned migration files (e.g., `0001_init.up.sql`, `0001_init.down.sql`).
 - Integrated a migration runner to apply migrations on startup or via CLI.
 - Added rollback support using `.down.sql` scripts.
@@ -53,7 +53,7 @@ In the context of the LicenseDB project, database migrations are essential to ev
 - Documented usage in README with guidelines for creating and running migrations.
 
 
-#### 🧾 Outcome  
+####  Outcome  
 - Successfully integrated a robust schema migration system into LicenseDB.
 - Developers can now safely introduce and track schema changes with version history.
 - Reduced deployment risks and established a scalable foundation for future features.
@@ -70,7 +70,7 @@ To ensure reliable and reproducible testing for the LicenseDB backend, I introdu
 
 ---
 
-#### ✅ Local & CI Test Environment
+#### Local & CI Test Environment
 
 Previously, setting up tests required manual DB configuration, which caused inconsistent results.  
 The new setup automates the entire testing workflow.
@@ -88,7 +88,7 @@ go test ./...
 
 This ensures developers can run tests on any machine with **one command**, without any extra setup.
 
-### 🧪 E2E Test Coverage (~60–70%)
+###  E2E Test Coverage (~60–70%)
 
 To validate real application behaviour rather than isolated unit scenarios, I added **end-to-end tests** covering major backend flows.
 
@@ -101,7 +101,7 @@ To validate real application behaviour rather than isolated unit scenarios, I ad
 This increased backend test coverage to **~60–70%**, providing greater stability and confidence in future development.
 
 ---
-### 🔧 Minor Endpoint Improvements
+###  🔧  Minor Endpoint Improvements
 
 As part of enhancing the API usability and maintainability, several improvements were made to user-related endpoints, logging, and data-fetching workflows.
 
@@ -110,7 +110,7 @@ As part of enhancing the API usability and maintainability, several improvements
 **PR:** https://github.com/fossology/LicenseDb/pull/144
 
 ---
-#### 📜 Changelogs for User Endpoints
+####  Changelogs for User Endpoints
 
 Added support for **endpoint-level changelogs**, allowing users and admins to track what changed, when, and by whom.  
 This increases transparency across updates made to user profiles or roles.
@@ -118,7 +118,7 @@ This increases transparency across updates made to user profiles or roles.
 **Key Benefit:** Easier auditability and traceability of user actions.
 
 
-#### 🔍 Fetch Licenses & Obligations by Text
+####  Fetch Licenses & Obligations by Text
 
 Implemented a new feature to **fetch existing licenses and obligations based on text input**.  
 This allows developers and admins to quickly find similar licenses or obligations using text queries, improving the license comparison and reuse workflow.
@@ -128,7 +128,7 @@ This allows developers and admins to quickly find similar licenses or obligation
 - Compare obligations with similar text  
 
 
-#### 📝 Improved Logging with Zap
+#### Improved Logging with Zap
 
 Replaced standard logging with **Zap Logger** for structured, performant, and context-rich logs.
 
