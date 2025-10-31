@@ -1,4 +1,4 @@
-![GSoC @ FOSSology](/gsocHeader.png)
+![GSoC @ FOSSology](https://github.com/ChayanDass/GSoC-25/blob/main/gsocHeader.png)
 
 
 <h1 align="center">🌟 My GSoC 2025 Journey with FOSSology 🌟</h1>
